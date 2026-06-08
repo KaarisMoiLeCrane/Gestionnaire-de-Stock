@@ -1,0 +1,9 @@
+d:\Gestionnaire de Stock\venv\Scripts\activate
+
+pip install -r requirements.txt
+uvicorn main:app --reload
+
+npm create vite@latest frontend -- --template react  
+cd frontend            # Pour entrer dans le dossier nouvellement créé
+npm install            # Pour télécharger les briques de base de React
+npm run dev            # Pour allumer le serveur de développement Frontend

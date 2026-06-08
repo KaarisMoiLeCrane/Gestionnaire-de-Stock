@@ -1,0 +1,28 @@
+venv/
+backend/__pycache__
+backend/stock.db
+
+# Logs
+fronted/logs
+fronted/*.log
+fronted/npm-debug.log*
+fronted/yarn-debug.log*
+fronted/yarn-error.log*
+fronted/pnpm-debug.log*
+fronted/lerna-debug.log*
+
+fronted/node_modules
+fronted/dist
+fronted/dist-ssr
+fronted/*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
